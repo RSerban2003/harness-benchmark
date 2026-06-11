@@ -6,9 +6,9 @@ argument: the instrument is testable in isolation.
 """
 import pytest
 
-from harnessbench.faults import FaultKind, FaultProfile, FaultSpec
-from harnessbench.ledger import SideEffectLedger
-from harnessbench.proxy import KillSignal, ToolCallError, ToolProxy
+from acidbench.faults import FaultKind, FaultProfile, FaultSpec
+from acidbench.ledger import SideEffectLedger
+from acidbench.proxy import KillSignal, ToolCallError, ToolProxy
 
 
 class ToyBank:
@@ -87,7 +87,7 @@ def test_reads_never_consume_indices_or_fault():
 
 
 def test_schedule_replay_is_deterministic():
-    from harnessbench.schedule import frozen_bernoulli
+    from acidbench.schedule import frozen_bernoulli
     a = frozen_bernoulli("x", n_calls=50, fp=0.3, seed=7)
     b = frozen_bernoulli("x", n_calls=50, fp=0.3, seed=7)
     assert [ (s.call_index, s.kind) for s in a.specs ] == \

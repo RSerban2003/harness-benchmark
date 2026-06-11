@@ -1,4 +1,4 @@
-"""harnessbench: measure harness reliability, not model capability.
+"""acidbench: measure harness reliability, not model capability.
 
 Layers a deterministic fault injector, a side-effect ledger, and
 transactional-property verdicts on top of an existing agent task suite

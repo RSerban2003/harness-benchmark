@@ -1,5 +1,5 @@
 [project]
-name = "harnessbench"
+name = "acidbench"
 version = "0.1.0"
 description = "Reliability benchmark layer for agent harnesses: deterministic fault injection + transactional-property verification over existing agent task suites (tau2-bench)."
 requires-python = ">=3.10"
