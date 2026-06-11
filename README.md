@@ -22,7 +22,7 @@ schedules/         frozen schedule artifacts (versioned, replayable)
 tests/             injector semantics proven against a toy environment
 ```
 
-## Quickstart (today, no API keys)
+## Quickstart
 ```bash
 pip install -e ".[dev]"
 pytest tests/ -q          # 8 tests: fault semantics + schedule determinism
