@@ -1,0 +1,16 @@
+# The experiment grid. The 2x2 (strong/weak model x bare/transactional
+# harness) is the paper's money figure; everything else is support.
+domains: [retail]            # add airline after retail is stable
+models:
+  strong: claude-sonnet-4    # via LiteLLM model strings, match tau2 .env
+  weak: gpt-4o-mini
+harnesses:
+  - react_bare               # no retries, no persistence (floor)
+  - react_retry              # naive retry-on-error (the duplicator)
+  - langgraph_checkpoint     # checkpoint/replay
+  - ours                     # the team's transactional harness, when ready
+fault_rates: [0.0, 0.1, 0.3] # 0.0 = calibration, matches prior work
+schedule_mode: frozen_bernoulli  # or: single_fault_sweep
+seeds: [7, 11, 13]
+n_per_cell: 30               # CP-95% CIs are informative at N=30
+k_for_pass_hat: 4

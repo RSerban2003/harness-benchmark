@@ -1,0 +1,26 @@
+name: retail_demo_fp0.3_seed7
+specs:
+- call_index: 1
+  kind: F1_crash_before_effect
+  effect_lands: true
+  note: ''
+- call_index: 2
+  kind: F1_crash_before_effect
+  effect_lands: true
+  note: ''
+- call_index: 4
+  kind: F2_crash_after_effect
+  effect_lands: true
+  note: ''
+- call_index: 5
+  kind: F4_duplicate_delivery
+  effect_lands: true
+  note: ''
+- call_index: 7
+  kind: F4_duplicate_delivery
+  effect_lands: true
+  note: ''
+- call_index: 8
+  kind: F1_crash_before_effect
+  effect_lands: true
+  note: ''
