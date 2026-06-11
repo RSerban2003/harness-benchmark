@@ -1,7 +1,5 @@
 # Benchmark Specification: Harness Reliability under Injected Faults
 
-**Project:** Agentic Revolution (CIDR 2027, submission 2026-08-04) Â· **Status:** Draft v0.1, 2026-06-11 Â· **Author:** Rares Serban
-
 ## 1. Purpose and claims served
 
 The paper claims that transactional guarantees for agentic workflows belong in the harness, not the model: idempotent and exactly-once tool effects, atomic multi-step sequences, and recovery after failure. Capability benchmarks cannot test these claims â€” they measure single-run task success under fault-free execution. This benchmark measures whether the *world remains correct* when infrastructure misbehaves mid-task, attributing differences to the harness by holding everything else fixed.
