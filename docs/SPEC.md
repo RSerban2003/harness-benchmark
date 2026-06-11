@@ -1,6 +1,6 @@
 # Benchmark Specification: Harness Reliability under Injected Faults
 
-**Project:** Agentic Revolution (CIDR 2027, submission 2026-08-04) · **Status:** Draft v0.1, 2026-06-11 · **Author:** Rares
+**Project:** Agentic Revolution (CIDR 2027, submission 2026-08-04) · **Status:** Draft v0.1, 2026-06-11 · **Author:** Rares Serban
 
 ## 1. Purpose and claims served
 
