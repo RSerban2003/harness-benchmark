@@ -1,4 +1,4 @@
-# harnessbench
+# Capability benchmarks ask whether the agent can do the task. ACIDBench asks whether the world is still correct when infrastructure misbehaves mid-task.
 
 Reliability benchmark layer for agent harnesses. Measures **harness
 properties** (idempotency, atomicity, recovery, cost under failure) —
