@@ -87,4 +87,3 @@ Atomix (arXiv:2602.14849) instrumented Ï„-bench, WebArena, and OSWorld with p
 | Jul 8 | Full C-MOT grid (baselines Ã— faults); violation evidence collected |
 | Jul 14 | C-VAL go/no-go with supervisors based on prototype readiness |
 | Jul 22 | Figures + benchmark section text (~1 page of 6) |
-| Aug 4 | CIDR submission |
