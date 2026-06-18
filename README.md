@@ -1,8 +1,8 @@
 # Capability benchmarks ask whether the agent can do the task. ACIDBench asks whether the world is still correct when infrastructure misbehaves mid-task.
 
 Reliability benchmark layer for agent harnesses. Measures **harness
-properties** (idempotency, atomicity, recovery, cost under failure) â€”
-not model capability â€” by layering deterministic fault injection and a
+properties** (idempotency, atomicity, recovery, cost under failure)”
+not model capability” by layering deterministic fault injection and a
 side-effect audit over an existing task suite (tau2-bench).
 
 Full design rationale: [`docs/SPEC.md`](docs/SPEC.md).
