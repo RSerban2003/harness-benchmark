@@ -10,14 +10,14 @@ Full design rationale: [`docs/SPEC.md`](docs/SPEC.md).
 ## Layout
 ```
 src/acidbench/
-  faults.py        fault taxonomy F1â€“F6 (mirrors Atomix F1â€“F5 + fleet churn)
+  faults.py        fault taxonomy (mirrors Atomix F1â€“F5 + fleet churn)
   schedule.py      frozen, replayable fault schedules (the methodological core)
   proxy.py         tool-call interposition with exact fault semantics
   ledger.py        ground-truth side-effect ledger + duplicate/blind audits
-  metrics.py       clean_success, pass^k, Clopperâ€“Pearson CIs, cost
+  metrics.py       clean_success, pass^k, CIs, cost
   run.py           grid runner (tau2 episode launch = next wiring task)
   adapters/tau2_adapter.py   integration contract with tau2-bench
-configs/grid.yaml  the experiment grid (models Ã— harnesses Ã— fault rates)
+configs/grid.yaml  the experiment grid (models, harnesses, fault rates)
 schedules/         frozen schedule artifacts (versioned, replayable)
 tests/             injector semantics proven against a toy environment
 ```
